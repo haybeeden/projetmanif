@@ -5,6 +5,8 @@ public class Righ : MonoBehaviour
 {
 
     bool mouseEnter = false;
+
+    public GameObject imagePhone;
     public Phone phone;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -27,7 +29,7 @@ public class Righ : MonoBehaviour
     public void OnMouseEnter()
     {
         Debug.Log("Goodbye World");
-        mouseEnter = true;
+        imagePhone;
     }
 }
 
