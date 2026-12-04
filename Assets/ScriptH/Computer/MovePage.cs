@@ -8,6 +8,10 @@ public class MovePage : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoint
     private RectTransform pageTransform;
     private Vector2 mouseOffset;
     private bool isDragged;
+    private float minX = 0;
+    private float maxX = 1700;
+    private float minY = 0;
+    private float maxY = 1080;
 
     void Awake()
     {
@@ -24,7 +28,12 @@ public class MovePage : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoint
     {
         if (isDragged)
         {
-            pageTransform.position = Mouse.current.position.ReadValue() + mouseOffset;
+            Vector2 newPos = Mouse.current.position.ReadValue() + mouseOffset;
+
+            newPos.x = Mathf.Clamp(newPos.x, minX, maxX);
+            newPos.y = Mathf.Clamp(newPos.y, minY, maxY);
+
+            pageTransform.position = newPos;
             pageTransform.SetAsLastSibling();
         }
     }
