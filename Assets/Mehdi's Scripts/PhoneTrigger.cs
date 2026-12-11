@@ -1,3 +1,4 @@
+using DG.Tweening;
 using UnityEngine;
 
 
@@ -7,12 +8,16 @@ public class Righ : MonoBehaviour
     bool mouseEnter = false;
 
     public GameObject imagePhone;
-    public Phone phone;
+
+    public float enterTweenPosition;
+    public float exitTweenPosition;
+    public float tweenDuration;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        RectTransform phoneTransform = imagePhone.GetComponent<RectTransform>();
     }
 
     // Update is called once per frame
@@ -20,7 +25,7 @@ public class Righ : MonoBehaviour
     {
         if (mouseEnter == true)
         {
-            phone.PhoneEnter();
+            /*imagePhone*.PhoneEnter();*/
             mouseEnter = false;
         }
 
@@ -28,8 +33,10 @@ public class Righ : MonoBehaviour
 
     public void OnMouseEnter()
     {
-        Debug.Log("Goodbye World");
-        imagePhone;
+        Debug.Log("Phone Enter");
+        /*phoneTransform*/
+        imagePhone.GetComponent<RectTransform>().DOMoveX(enterTweenPosition, tweenDuration)
+           .SetEase(Ease.OutCirc);
     }
 }
 
