@@ -5,11 +5,12 @@ using UnityEngine.InputSystem;
 
 public class MovePage : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
 {
+    //// permet de bouger (drag) une page internet avec la souris
     private RectTransform pageTransform;
     private Vector2 mouseOffset;
     private bool isDragged;
     private float minX = 0;
-    private float maxX = 1700;
+    private float maxX = 1400;
     private float minY = 0;
     private float maxY = 1080;
 

@@ -29,7 +29,7 @@ public class Righ : MonoBehaviour
     public void OnMouseEnter()
     {
         Debug.Log("Goodbye World");
-        imagePhone;
+        //imagePhone;
     }
 }
 

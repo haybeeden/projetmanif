@@ -10,9 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e296935966685084d85248e2c9f5e722, type: 3}
-  m_Name: LR_Pres_1
-  m_EditorClassIdentifier: Assembly-CSharp::lineRadioEntry
-  lineTxt: "Face \xE0 la fuite de manifestants, Andrea Escoffier autorise la fouille
-    de b\xE2timents."
+  m_Name: LR_1_J_3
+  m_EditorClassIdentifier: Assembly-CSharp::audioLineEntry
+  lineTxt: "la surface de nombreux b\xE2timents."
   lineTime: 3
-  lineIsHint: 0
