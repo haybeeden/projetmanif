@@ -10,8 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e296935966685084d85248e2c9f5e722, type: 3}
-  m_Name: LR_Pres_4
+  m_Name: LR_3_F_2
   m_EditorClassIdentifier: Assembly-CSharp::audioLineEntry
-  lineTxt: " qui se seraient r\xE9fugi\xE9s dans les appartements alentour."
-  lineTime: 3
+  lineTxt: "La police, jusque-l\xE0 dans la rue afin de contenir la violence des
+    manifestants, est "
+  lineTime: 4
   lineIsHint: 0

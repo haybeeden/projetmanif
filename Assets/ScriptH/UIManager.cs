@@ -21,11 +21,12 @@ public class UIManager : MonoBehaviour
     void Update()
     {
         rect.anchoredPosition = Vector2.MoveTowards(
-            rect.anchoredPosition, nextPos, speed * Time.deltaTime);
+        rect.anchoredPosition, nextPos, speed);
     }
 
     public void ToggleUI()
     {
+        Debug.Log("enter");
         if (rect.anchoredPosition != nextPos) return;
 
         atCenter = !atCenter; // à chaque toggle, change si atcenter est true ou false
