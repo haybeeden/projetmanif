@@ -1,7 +1,12 @@
 using DG.Tweening;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using static UnityEngine.RuleTile.TilingRuleOutput;
 
-public class ImageManager : MonoBehaviour
+
+
+
+public class PhoneManager : MonoBehaviour
 {
 
     public GameObject phoneTrigger;
@@ -22,7 +27,7 @@ public class ImageManager : MonoBehaviour
         
     }
 
-    public void OnMouseExit()
+    public void OnPointerExit()
     {
         Debug.Log("BBL");
         transform.DOMoveX(exitTweenPosition, tweenDuration)

@@ -33,15 +33,14 @@ public class Righ : MonoBehaviour
 
     public void OnMouseEnter()
     {
-<<<<<<< HEAD
+
         Debug.Log("Phone Enter");
         /*phoneTransform*/
         imagePhone.GetComponent<RectTransform>().DOMoveX(enterTweenPosition, tweenDuration)
            .SetEase(Ease.OutCirc);
-=======
+
         Debug.Log("Goodbye World");
         //imagePhone;
->>>>>>> c76d9c7031488ef0f40f5b18baea16adb875c38a
     }
 }
 
