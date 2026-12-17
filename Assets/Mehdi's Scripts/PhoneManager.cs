@@ -9,8 +9,6 @@ using static UnityEngine.RuleTile.TilingRuleOutput;
 public class PhoneManager : MonoBehaviour
 {
 
-    public GameObject phoneTrigger;
-
     public float exitTweenPosition;
     public float tweenDuration;
 
@@ -27,7 +25,13 @@ public class PhoneManager : MonoBehaviour
         
     }
 
-    public void OnPointerExit()
+    public void ExitPhone()
+    {
+        GetComponent<RectTransform>().DOMoveX(exitTweenPosition, tweenDuration)
+            .SetEase(Ease.OutExpo);
+    }
+
+   /* public void OnPointerExit()
     {
         Debug.Log("BBL");
         transform.DOMoveX(exitTweenPosition, tweenDuration)
@@ -38,5 +42,5 @@ public class PhoneManager : MonoBehaviour
     public void AbleTrigger()
     {
         phoneTrigger.SetActive(true);
-    }
+    }*/
 }
