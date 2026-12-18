@@ -8,11 +8,11 @@ public class MovePage : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoint
     //// permet de bouger (drag) une page internet avec la souris
     private RectTransform pageTransform;
     private Vector2 mouseOffset;
-    private bool isDragged;
-    private float minX = 0;
-    private float maxX = 1400;
-    private float minY = 0;
-    private float maxY = 1080;
+    public bool isDragged = false;
+    private float minX = 330;
+    private float maxX = 700;
+    private float minY = 250;
+    private float maxY = 380;
 
     void Awake()
     {

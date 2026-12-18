@@ -31,12 +31,12 @@ public class radioDialogueManager : MonoBehaviour
         Restart:
         foreach(var line in show.radioShow)
         {
-            Debug.Log("Tentative de passer un dialogue");
+            //Debug.Log("Tentative de passer un dialogue");
             if(line.lineTxt != "")
             {
                 if(line.lineTime != 0)
                 {
-                    Debug.Log("Dialogue correct");
+                    //Debug.Log("Dialogue correct");
                     radioSubUI.text = line.lineTxt;
                     yield return new WaitForSeconds(line.lineTime); // attends lineTime secondes avant de passer à la prochaine ligne
                     }
