@@ -9,10 +9,10 @@ public class MovePage : MonoBehaviour, IPointerDownHandler, IDragHandler, IPoint
     private RectTransform pageTransform;
     private Vector2 mouseOffset;
     public bool isDragged = false;
-    private float minX = 330;
-    private float maxX = 700;
-    private float minY = 250;
-    private float maxY = 380;
+    private float minX = 420;
+    private float maxX = 785;
+    private float minY = 320;
+    private float maxY = 415;
 
     void Awake()
     {
