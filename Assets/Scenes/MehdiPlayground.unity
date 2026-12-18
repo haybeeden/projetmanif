@@ -2721,7 +2721,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Righ
   imagePhone: {fileID: 1430887995}
-  enterTweenPosition: 1030
+  enterTweenPosition: {x: 639, y: 232}
   tweenDuration: 1
 --- !u!4 &958237709
 Transform:
@@ -2822,7 +2822,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 2006817820}
         m_TargetAssemblyTypeName: PhoneManager, Assembly-CSharp
         m_MethodName: ExitPhone
         m_Mode: 1
@@ -3951,7 +3951,7 @@ Canvas:
   m_GameObject: {fileID: 1402142362}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
+  m_RenderMode: 1
   m_Camera: {fileID: 0}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -4091,14 +4091,14 @@ RectTransform:
   m_Children:
   - {fileID: 1518875514}
   - {fileID: 2060088384}
-  - {fileID: 1043179502}
   - {fileID: 2481491}
+  - {fileID: 1043179502}
   m_Father: {fileID: 1402142366}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 243.48, y: 7}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 935, y: 232}
+  m_SizeDelta: {x: 800, y: 450}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1430887997
 MonoBehaviour:
@@ -5601,7 +5601,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e93fd372a5bd1274bb555c60d510b762, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhoneManager
-  exitTweenPosition: 1410
+  exitTweenPosition: {x: 935, y: 232}
   tweenDuration: 1
   messagePhone: {fileID: 2060088383}
   naomi2Button: {fileID: 795560525}
