@@ -40,16 +40,21 @@ public class PhoneManager : MonoBehaviour
             .SetEase(Ease.OutExpo);
     }
 
-   /* public void OnPointerExit()
+    public void ChangeMessage(RectTransform targetMessage) // changer de page sur le site
     {
-        Debug.Log("BBL");
-        transform.DOMoveX(exitTweenPosition, tweenDuration)
-           .SetEase(Ease.OutExpo);
-        Invoke("AbleTrigger", tweenDuration);
+        targetMessage.SetAsLastSibling();
     }
 
-    public void AbleTrigger()
-    {
-        phoneTrigger.SetActive(true);
-    }*/
+    /* public void OnPointerExit()
+     {
+         Debug.Log("BBL");
+         transform.DOMoveX(exitTweenPosition, tweenDuration)
+            .SetEase(Ease.OutExpo);
+         Invoke("AbleTrigger", tweenDuration);
+     }
+
+     public void AbleTrigger()
+     {
+         phoneTrigger.SetActive(true);
+     }*/
 }
