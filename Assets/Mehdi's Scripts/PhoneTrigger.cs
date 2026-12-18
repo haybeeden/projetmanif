@@ -4,39 +4,25 @@ using UnityEngine;
 
 public class Righ : MonoBehaviour
 {
-
-    bool mouseEnter = false;
+    RectTransform phoneTransform;
 
     public GameObject imagePhone;
 
     public float enterTweenPosition;
-    public float exitTweenPosition;
     public float tweenDuration;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        RectTransform phoneTransform = imagePhone.GetComponent<RectTransform>();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (mouseEnter == true)
-        {
-            /*imagePhone*.PhoneEnter();*/
-            mouseEnter = false;
-        }
-
+        phoneTransform = imagePhone.GetComponent<RectTransform>();
     }
 
     public void OnMouseEnter()
     {
 
         Debug.Log("Phone Enter");
-        /*phoneTransform*/
-        imagePhone.GetComponent<RectTransform>().DOMoveX(enterTweenPosition, tweenDuration)
+        phoneTransform.DOMoveX(enterTweenPosition, tweenDuration)
            .SetEase(Ease.OutCirc);
 
         Debug.Log("Goodbye World");

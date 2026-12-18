@@ -8,15 +8,24 @@ using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public class PhoneManager : MonoBehaviour
 {
+    RectTransform exitPhone;
 
     public float exitTweenPosition;
     public float tweenDuration;
+
+    public GameObject messagePhone;
+    public GameObject naomi2Button;
+
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        exitPhone = GetComponent<RectTransform>();
+
+        messagePhone.SetActive(false);
+        naomi2Button.SetActive(false);
+
     }
 
     // Update is called once per frame
@@ -27,7 +36,7 @@ public class PhoneManager : MonoBehaviour
 
     public void ExitPhone()
     {
-        GetComponent<RectTransform>().DOMoveX(exitTweenPosition, tweenDuration)
+        exitPhone.DOMoveX(exitTweenPosition, tweenDuration)
             .SetEase(Ease.OutExpo);
     }
 
