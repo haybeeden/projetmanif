@@ -3,6 +3,10 @@ using DG.Tweening;
 
 public class Phone : MonoBehaviour
 {
+
+    /* !! OBSOLETE !!
+     For archive only
+
     public GameObject phoneTrigger;
 
     public float enterTweenPosition;
@@ -27,7 +31,7 @@ public class Phone : MonoBehaviour
     {
         transform.DOMoveX(enterTweenPosition, tweenDuration)
            .SetEase(Ease.OutCirc);
-        /*easings.net*/
+        /*easings.net
         Debug.Log("Acacab");
         phoneTrigger.SetActive(false);
     }
@@ -43,5 +47,5 @@ public class Phone : MonoBehaviour
     public void AbleTrigger()
     {
         phoneTrigger.SetActive(true);
-    }
+    }*/
 }
