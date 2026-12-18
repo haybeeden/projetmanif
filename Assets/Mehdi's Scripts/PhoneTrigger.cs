@@ -8,7 +8,7 @@ public class Righ : MonoBehaviour
 
     public GameObject imagePhone;
 
-    public float enterTweenPosition;
+    public Vector2 enterTweenPosition;
     public float tweenDuration;
 
 
@@ -22,7 +22,7 @@ public class Righ : MonoBehaviour
     {
 
         Debug.Log("Phone Enter");
-        phoneTransform.DOMoveX(enterTweenPosition, tweenDuration)
+        phoneTransform.DOAnchorPos(enterTweenPosition, tweenDuration)
            .SetEase(Ease.OutCirc);
 
         Debug.Log("Goodbye World");

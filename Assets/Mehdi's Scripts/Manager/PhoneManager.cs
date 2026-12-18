@@ -10,7 +10,7 @@ public class PhoneManager : MonoBehaviour
 {
     RectTransform exitPhone;
 
-    public float exitTweenPosition;
+    public Vector2 exitTweenPosition;
     public float tweenDuration;
 
     public GameObject messagePhone;
@@ -36,7 +36,7 @@ public class PhoneManager : MonoBehaviour
 
     public void ExitPhone()
     {
-        exitPhone.DOMoveX(exitTweenPosition, tweenDuration)
+        exitPhone.DOAnchorPos(exitTweenPosition, tweenDuration)
             .SetEase(Ease.OutExpo);
     }
 
